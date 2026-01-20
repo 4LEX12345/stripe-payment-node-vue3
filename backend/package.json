@@ -1,0 +1,20 @@
+{
+  "name": "stripe-backend",
+  "version": "1.0.0",
+  "description": "Stripe Payment Intents API backend",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["stripe", "payment", "api"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "stripe": "^14.7.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5"
+  }
+}
